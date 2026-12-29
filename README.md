@@ -7,33 +7,31 @@ A Python chess engine and game! I'll be using PyGame to make it and will not be 
 Users can highlight squares and make arrows by right-clicking. Right-clicking and letting go on the same square highlights it red, and letting go on a different square draws an arrow from the first square to the last square. This is similar to features on nearly every chess site, giving users a similar experience. Left-clicking on the board also clears all the annotations currently on screen.
 
 ### Customization
-Users can customize the values in `settings.py` with the ability to customize:
- - FPS
- - Square Size
- - Board Size*
- - Window Width*
- - Window Height*
- - Sidebar Size*
- - Light Square Color
- - Dark Square Color
- - Light Highlighted Square Color
- - Dark Highlighted Square Color
- - Sidebar Background Color
- - Arrow Color
- - Arrow Size Scale**
- - Shaft (Non-Head Part) Width Scale**
- - Head Width Scale**
- - Head Length Scale**
- - Arrow Start Margin**
- - Arrow End Margin**
-
-***not recommended to change** | ****tweak only slightly; big changes may break**
+Users can customize the values in `settings.py` with the ability to customize 40 different values
 
 ### Bitboards
 Represents all piece types (Black and White: Pawns, Knights, Bishops, Rooks, Queens, and Kings) using bitboards, but pieces and legal moves are not yet rendered, which I am planning to add in the next update.
 
-### FEN String Parsing
-Parses FEN strings, including all pieces, current turn color, castling, en passant, halfmove clock, and fullmove number, but there is no way to currently input it through the GUI, so you have to input it through the code (although it won't render anyway, so don't bother).
+### FEN String Parsing and Validation
+Parses FEN strings, including all pieces, current turn color, castling, en passant, halfmove clock, and fullmove number, but there is no way to currently input it through the GUI, so you have to input it through the code. Also validates FEN strings to filter out impossible positions.
+
+### Sprites
+Uses and scales sprites based on the settings in `settings.py`
+
+### Piece movement
+Can click and move pieces, but drag-and-drop is not supported yet.
+
+### Pseudo legal move checking
+Only allows players to make pseudo-legal moves, which are moves that a piece can make while disregarding whether the king is left in check afterwards.
+
+### (Pseudo) legal move indicators
+Similar to other chess websites, there are dots on empty squares a piece can move to and rings around pieces it can capture.
+
+### En passant and promotion
+Supports the rules of en passant and promoting a pawn.
+
+### Turn-based movement
+Only allows players to move pieces based on which side's turn it is.
 
 | File | Purpose |
 |---|---|
@@ -66,7 +64,7 @@ Install the project's dependencies according to its `pyproject.toml` configurati
 
 ### Running
 
-Run the main.py:
+Run main.py:
 
 ```bash
 python main.py
