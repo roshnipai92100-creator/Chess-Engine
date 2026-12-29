@@ -21,7 +21,7 @@ Uses and scales sprites based on the settings in `settings.py`
 ### Piece movement
 Can click and move pieces, but drag-and-drop is not supported yet.
 
-### Pseudo legal move checking
+### Pseudo-legal move checking
 Only allows players to make pseudo-legal moves, which are moves that a piece can make while disregarding whether the king is left in check afterwards.
 
 ### (Pseudo) legal move indicators
@@ -38,9 +38,9 @@ Only allows players to move pieces based on which side's turn it is.
 | `main.py` | Renders background of gameboard and annotations |
 | `settings.py` | Settings that the user can customize |
 | `constants.py` | Stores constants used throughout the project (Do Not Change) |
-| engine > `board.py` | Stores a board of all the pieces and parses FEN strings |
-| gui > `board_ui.py` | Manages the GUI of the game (mainly sidebar), nothing added currently |
-| gui > assets | Stores all the chess piece sprites (currently unused) |
+| engine > `board.py` | Stores the position of all pieces and performs movement and legal move checks |
+| gui > `board_ui.py` | Manages the UI of the game |
+| gui > assets | Stores all the chess piece sprites |
 
 ## Installation and Requirements
 
