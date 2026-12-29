@@ -1,5 +1,7 @@
+RANK_SQUARES: int = 8
 BOARD_SQUARES: int = 64
 BOARD_MASK: int = (1 << BOARD_SQUARES) - 1
+PROMOTION_RANKS_MASK: int = ((1 << RANK_SQUARES) - 1) | (((1 << RANK_SQUARES) - 1) << (BOARD_SQUARES - RANK_SQUARES))
 
 # Starting FEN string and mapping
 STARTING_FEN: str = "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"

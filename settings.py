@@ -5,7 +5,7 @@ type RGB = tuple[int, int, int]
 FPS: int = 60
 
 # Board dimensions
-SQUARE_SIZE: int = 64 # Note: Also scales nearly everything else (you can tweak other things)
+SQUARE_SIZE: int = 96 # Note: Also scales nearly everything else (you can tweak other things)
 BOARD_SIZE: int = SQUARE_SIZE * 8
 
 # Window dimensions
@@ -20,7 +20,10 @@ LIGHT_SQUARE: RGB = (235, 236, 208)
 DARK_SQUARE: RGB = (115, 149, 82)
 LIGHT_HIGHLIGHTED_SQUARE: RGB = (235, 125, 106)
 DARK_HIGHLIGHTED_SQUARE: RGB = (211, 108, 80)
+LIGHT_SELECTED_SQUARE: RGB = (245, 246, 130)
+DARK_SELECTED_SQUARE: RGB = (185, 202, 67)
 ARROW_COLOR: RGB = (238, 168, 25)
+PROMOTION_MENU_COLOR: RGB = (255, 255, 255)
 SIDEBAR_BACKGROUND: RGB = (186, 202, 68)
 
 # Arrow Customization
@@ -28,5 +31,28 @@ ARROW_SCALE: float = 0.9
 SHAFT_WIDTH_SCALE: float = 0.28
 HEAD_WIDTH_SCALE: float = 0.62
 HEAD_LENGTH_SCALE: float = 0.42
-START_MARGIN: float = 0.22
+START_MARGIN: float = 0.34
 END_MARGIN: float = 0.051
+
+# Coordinate Label
+COORDINATE_FONT: str = "Arial" # Must have font downloaded to machine: delete the # on line 17 in main.py to find all the fonts you have downloaded
+COORDINATE_FONT_SIZE: int = 16
+COORDINATE_LIGHT_SQUARE_FONT_COLOR: RGB = (115, 149, 82)
+COORDINATE_DARK_SQUARE_FONT_COLOR: RGB = (235, 236, 208)
+COORDINATE_IS_BOLD: bool = True
+COORDINATE_IS_ITALIC: bool = False
+COORDINATE_IS_SMOOTH: bool = True
+COORDINATE_RANKS_LEFT_MARGIN: float = 2
+COORDINATE_RANKS_TOP_MARGIN: float = 2
+COORDINATE_FILES_RIGHT_MARGIN: float = 10
+COORDINATE_FILES_BOTTOM_MARGIN: float = 18
+
+# Legal move indicator
+COLOR_KEY: RGB = (255, 0, 255) # Assign to an unused color for punching out shapes
+LEGAL_MOVE_LIGHT_EMPTY_INDICATOR_COLOR: RGB = (202, 203, 179)
+LEGAL_MOVE_DARK_EMPTY_INDICATOR_COLOR: RGB = (99, 128, 70)
+LEGAL_MOVE_LIGHT_ENEMY_INDICATOR_COLOR: RGB = (202, 203, 179)
+LEGAL_MOVE_DARK_ENEMY_INDICATOR_COLOR: RGB = (99, 128, 70)
+LEGAL_MOVE_EMPTY_INDICATOR_RADIUS: int = SQUARE_SIZE // 6
+LEGAL_MOVE_ENEMY_INDICATOR_RADIUS: int = SQUARE_SIZE * 9 // 20
+LEGAL_MOVE_ENEMY_INDICATOR_RING_THICKNESS: int = 8
